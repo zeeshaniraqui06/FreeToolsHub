@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Code Generator - FreeTools Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">FreeTools <span>Hub.</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#tools">All Tools</a>
+        </nav>
+
+    </header>
+
+
+    <section class="qr-container">
+
+        <h1>QR Code Generator</h1>
+
+        <p>Create your own QR code instantly.</p>
+
+
+        <input
+            type="text"
+            id="qrInput"
+            placeholder="Enter text or website URL..."
+        >
+
+        <button id="generateQR" class="calculate-btn">
+            Generate QR Code
+        </button>
+
+
+        <div id="qrResult"></div>
+
+        <button id="downloadQR" class="calculate-btn" hidden>
+            Download QR Code
+        </button>
+
+        <p id="qrMessage"></p>
+
+    </section>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script src="qr-generator.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Word Counter - FreeTools Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">FreeTools <span>Hub.</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#tools">All Tools</a>
+        </nav>
+    </header>
+
+    <section class="word-container">
+
+        <h1>Word Counter</h1>
+
+        <p>Count words and characters instantly.</p>
+
+        <textarea
+            id="textInput"
+            placeholder="Start typing or paste your text here..."
+        ></textarea>
+
+        <div class="counter-grid">
+
+            <div class="counter-card">
+                <h2 id="wordCount">0</h2>
+                <p>Words</p>
+            </div>
+
+            <div class="counter-card">
+                <h2 id="charCount">0</h2>
+                <p>Characters</p>
+            </div>
+
+            <div class="counter-card">
+                <h2 id="noSpaceCount">0</h2>
+                <p>Without Spaces</p>
+            </div>
+
+            <div class="counter-card">
+                <h2 id="sentenceCount">0</h2>
+                <p>Sentences</p>
+            </div>
+
+            <div class="counter-card">
+                <h2 id="paragraphCount">0</h2>
+                <p>Paragraphs</p>
+            </div>
+
+        </div>
+
+        <button id="copyButton" class="calculate-btn">
+            Copy Text
+        </button>
+
+        <p id="copyMessage"></p>
+
+    </section>
+
+    <script src="word-counter.js"></script>
+
+</body>
+</html>

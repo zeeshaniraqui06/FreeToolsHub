@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image to Base64 - FreeTools Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">FreeTools <span>Hub.</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#tools">All Tools</a>
+        </nav>
+    </header>
+
+
+    <section class="base64-container">
+
+        <h1>Image to Base64 Converter</h1>
+
+        <p>Convert your image into Base64 text instantly.</p>
+
+
+        <label for="imageInput" class="upload-box">
+            <span>📁 Choose an Image</span>
+            <small>PNG, JPG, WEBP supported</small>
+        </label>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+            hidden
+        >
+
+
+        <div id="imagePreview"></div>
+
+
+        <textarea
+            id="base64Output"
+            placeholder="Your Base64 code will appear here..."
+            readonly
+        ></textarea>
+
+
+        <div class="base64-buttons">
+
+            <button id="copyBase64" class="calculate-btn">
+                Copy Base64
+            </button>
+
+            <button id="downloadBase64" class="calculate-btn">
+                Download TXT
+            </button>
+
+        </div>
+
+
+        <p id="base64Message"></p>
+
+    </section>
+
+
+    <script src="image-to-base64.js"></script>
+
+</body>
+</html>
